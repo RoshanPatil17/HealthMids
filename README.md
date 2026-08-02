@@ -1,2 +1,0 @@
-# HealthMids
-symtoms detection
